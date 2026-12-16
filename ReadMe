@@ -1,1 +1,13 @@
-1111
+# CNOT Circuit Results and Matrices
+
+Result and matrix files for *A Construction-Reduction Framework to Optimize the Quantum Implementations of Linear Layers*.
+
+- `Results/`: verified, in-place, ancilla-free CNOT circuits.
+- `Matrices/`: Input matrices; `_i_` denotes the involutory version.
+
+**Naming:** `Matrix__gG_dD.txt` (G = gates, D = depth).
+
+**Format:**
+```text
+# s-XOR: G gates  depth: D  matrix: nxn
+xi = xi + xj (layer) // implement yk
