@@ -1,0 +1,11 @@
+  :: 16x16
+  g++ -O3 -std=c++11 -DSIZE=16 -DRESTART_NUM=30 -DLAMBDA=50 fast_v7.cpp -o fast_v7_16.exe
+  fast_v7_16.exe MIDORI.txt output_MIDORI.txt
+
+  :: 32x32
+  g++ -O3 -std=c++11 -DSIZE=32 -DRESTART_NUM=30 -DLAMBDA=50 fast_v7.cpp -o fast_v7_32.exe
+  fast_v7_32.exe Clefia_M0.txt output_Clefia_M0.txt
+
+  :: 64x64
+  g++ -O3 -std=c++11 -DSIZE=64 -DRESTART_NUM=30 -DLAMBDA=50 fast_v7.cpp -o fast_v7_64.exe
+  fast_v7_64.exe Whirlpool.txt output_Whirlpool.txt
